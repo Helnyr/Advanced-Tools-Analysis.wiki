@@ -28,7 +28,7 @@ To compare all the shader variables in order to find a significant impact on FPS
 * [Exporting data in Unity to open in Excel as a spreadsheet](https://www.youtube.com/watch?v=sU_Y2g1Nidk)
 * [FPS Counter](https://forum.unity.com/threads/fps-counter.505495/)
 
-The following setup was used to test:
+The [following setup](https://www.pccomponentes.com/msi-gl75-9sek-074xes-intel-core-i7-9750h-16gb-1tb-ssd-rtx-2060-173) was used to test:
 
 * CPU: Intel(R) Core(TM) i7-9750H @ 2.60GHz
 * GPU: NVIDIA GeForce RTX 2060
