@@ -41,3 +41,4 @@ The following setup was used to test:
 # Conclusion
 
 # Discussion
+The system used for all of these testing was the one mentioned above. When running these experiments on various hardware, it can be assumed that similar behavior will manifest itself, albeit to differing degrees depending on the system's power. This does not, however, guarantee that running these tests on various hardware would produce behaviors that are identical. Some factors may have a greater or lesser effect on systems employing different hardware.
