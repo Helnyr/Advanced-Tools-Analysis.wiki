@@ -36,6 +36,8 @@ The [following setup](https://www.pccomponentes.com/msi-gl75-9sek-074xes-intel-c
 * Motherboard: MS-17E5
 * System Model: GL75 9SEK
 
+Unity version: 2021.3.18
+
 # Analysis
 
 # Conclusion
