@@ -1,0 +1,41 @@
+# Description
+Shaders are a good resource that are used to define how materials and textures are rendered on the scene. Shaders allow developers to create specific and customized visual effects such as water, outlines for objects, dynamic illumination or in this case grass.
+
+Grass shaders are a faster and more efficient solution in terms of performance than 3D models because it uses rendering techniques that allow the grass to be represented in a realistic and detailed way without having to load a large amount of data into the system's memory.
+
+A 3D grass model is typically composed of a large number of polygons, each of which represents a small section of grass. When the model is rendered, the computer has to process each of these polygons to create the final image, which can be very costly in terms of computational resources. In addition, the 3D grass model cannot easily adapt to different types of terrain or to different lighting and shading conditions.
+
+On the other hand, a shader uses advanced programming techniques to simulate the appearance of grass without the need to use a detailed 3D model. Instead, the shader uses algorithms to simulate the way the grass bends and sways in the wind, as well as the way light reflects off the blades of grass. These algorithms are highly optimized and can produce highly detailed and realistic images without requiring a large amount of computational resources.
+
+With this in mind, there’s an important aspect in order to make a more realistic shader, which is the interaction with the environment, so that when a character passes over the grass, the blades move around it. These calculations might affect performance depending on the number of characters walking through it simultaneously, so a series of tests are necessary to determine at what point the amount of characters have a significant impact on FPS. 
+
+Besides that, there will also be four other variables that will be analyzed in order to determine its impact on FPS combined with the amount of characters on scene. The variables are Tessellation, Blade width, Blade height and Wind strength.
+
+This shader has been made by using following tutorials:
+
+* [Unity Grass Shader Tutorial](https://roystan.net/articles/grass-shader/)
+* [How To Make An Interactive Grass Shader](https://gamedev.center/tutorial-how-to-make-an-interactive-grass-shader-in-unity/)
+
+The code from the last tutorial has been adapted to interact with multiple characters at the same time. Also a simple code for the characters to walk around within the limits of the grass zone was implemented
+
+**Evaluation Proposal**: Compare the impact of different variables and the amount of characters interacting with the shader on FPS.
+
+# Performing the tests
+To compare all the shader variables in order to find a significant impact on FPS, they need to be compared to each other. All this data will be collected in an excel spreadsheet using the following tutorial:
+
+* [Exporting data in Unity to open in Excel as a spreadsheet](https://www.youtube.com/watch?v=sU_Y2g1Nidk)
+* [FPS Counter](https://forum.unity.com/threads/fps-counter.505495/)
+
+The following setup was used to test:
+
+* CPU: Intel(R) Core(TM) i7-9750H @ 2.60GHz
+* GPU: NVIDIA GeForce RTX 2060
+* RAM: 16,0 GB
+* Motherboard: MS-17E5
+* System Model: GL75 9SEK
+
+# Analysis
+
+# Conclusion
+
+# Discussion
