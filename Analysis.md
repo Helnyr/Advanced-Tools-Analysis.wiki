@@ -54,7 +54,7 @@ _Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23_
 
 
 ![](https://i.imgur.com/dxtBFUZ.png)
-_Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69_
+_Average FPS for Heigth 1: 63 - Average FPS for Heigth 2: 62_
 
 ![](https://i.imgur.com/Z2SubWV.png)
 _Average FPS for Width 1: 51 - Average FPS for Wind 0.7: 68_
