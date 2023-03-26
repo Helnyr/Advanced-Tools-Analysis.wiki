@@ -65,11 +65,15 @@ _Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23_
 
 
 ## 80 Characters
+As expected after the first test with the 70 characters, the tests with 80 characters also showed no significant change in grass height, width or wind intensity.
+
 ![](https://i.imgur.com/dxtBFUZ.png)
 _Average FPS for Heigth 1: 63 - Average FPS for Heigth 2: 62_
 
 ![](https://i.imgur.com/Z2SubWV.png)
 _Average FPS for Width 1: 51 - Average FPS for Wind 0.7: 68_
+
+In the case of tessellation at 10 and 15, the average FPS values showed that the project was unsustainable, taking into account that the "default" value at which the shader was originally set was with tessellation at 7.
 
 ![](https://i.imgur.com/v4bF4k6.png)
 _Average FPS for Tasselation 10: 29 - Average FPS for Tasselation 15: 22_
