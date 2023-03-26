@@ -40,9 +40,10 @@ Unity version: 2021.3.18
 
 # Analysis
 
+## Characters amount
 ![](https://i.imgur.com/XhDZb70.png)
 
-
+## 70 Characters
 ![](https://i.imgur.com/tVtmIZ9.png)
 _Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69_
 
@@ -53,6 +54,7 @@ _Average FPS for Width 1: 56 - Average FPS for Wind 0.7: 76_
 _Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23_
 
 
+## 80 Characters
 ![](https://i.imgur.com/dxtBFUZ.png)
 _Average FPS for Heigth 1: 63 - Average FPS for Heigth 2: 62_
 
@@ -61,6 +63,7 @@ _Average FPS for Width 1: 51 - Average FPS for Wind 0.7: 68_
 
 ![](https://i.imgur.com/v4bF4k6.png)
 _Average FPS for Tasselation 10: 29 - Average FPS for Tasselation 15: 22_
+
 
 # Conclusion
 
