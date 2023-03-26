@@ -41,14 +41,24 @@ Unity version: 2021.3.18
 # Analysis
 
 ## Characters amount
+Initially, some "default" values were assigned to the grass shader in order to evaluate its performance only according to the number of characters in the scene. 100 characters were reached on the scene after 10 tests with 10-character increments each were conducted. The average FPS for each test was determined by recording a sample of 5 seconds for each test. With this initial test, the conclusion was that the limit of characters that the scene could  handle before it had a significant impact on FPS were 70 to 80 characters, so these were the values on which the other shader parameters mentioned above were tested.
+
 ![](https://i.imgur.com/XhDZb70.png)
 
+
 ## 70 Characters
+With the configuration for the 70 characters ready, several tests were made where each of the shader parameters were evaluated separately, in the case of the height, two tests were made with two different values: One with the height at 1 and the other with the height at 2, taking into account that the original value of this parameter was 0.5
+Neither test showed a significant impact on the FPS, and therefore both tests gave fairly similar results to the first test which was done with 70 characters and the default shader values.
+
 ![](https://i.imgur.com/tVtmIZ9.png)
 _Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69_
 
+After the tests in which both width of the grass blades and wind intensity were modified, the results were similar to those of the height modification and there was no significant change in the amount of FPS.
+
 ![](https://i.imgur.com/kI8nsGO.png)
 _Average FPS for Width 1: 56 - Average FPS for Wind 0.7: 76_
+
+However, the tasselation level did have a highly significant impact on the FPS, as by splitting the mesh on which the shader was applied in order to add more grass blades, the rendering calculation along with the distortion caused by the characters walking arround is highly increased, causing the FPS to drop drastically and making it not recommended to apply to a real project with the values used for the test.
 
 ![](https://i.imgur.com/F5C3Z33.png)
 _Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23_
