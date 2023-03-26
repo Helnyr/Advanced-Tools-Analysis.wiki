@@ -36,7 +36,7 @@ The [following setup](https://www.pccomponentes.com/msi-gl75-9sek-074xes-intel-c
 * Motherboard: MS-17E5
 * System Model: GL75 9SEK
 
-Unity version: 2021.3.18
+**Unity version**: 2021.3.18
 
 # Analysis
 
@@ -76,6 +76,7 @@ _Average FPS for Tasselation 10: 29 - Average FPS for Tasselation 15: 22_
 
 
 # Conclusion
+It was seen the shader itself is good enough to work properly in a small game project, however, tessellation is a parameter that must be taken into account when applying this shader to certain surfaces, since if the mesh on which it is applied is not correctly formed, the grass areas will be irregular and may cause problems. The number of characters that can interact with this shader is also a key factor, as the user will need to adjust these two parameters so that the performance of the computer does not drop too much if there are many objects with which the user wants this shader to interact.
 
 # Discussion
 The system used for all of these testing was the one mentioned above. When running these experiments on various hardware, it can be assumed that similar behavior will manifest itself, albeit to differing degrees depending on the system's power. This does not, however, guarantee that running these tests on various hardware would produce behaviors that are identical. Some factors may have a greater or lesser effect on systems employing different hardware.
