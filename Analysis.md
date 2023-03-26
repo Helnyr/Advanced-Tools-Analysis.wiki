@@ -40,6 +40,14 @@ Unity version: 2021.3.18
 
 # Analysis
 
+![](https://imgur.com/XhDZb70)
+![](https://imgur.com/tVtmIZ9)
+![](https://imgur.com/F5C3Z33)
+![](https://imgur.com/kI8nsGO)
+![](https://imgur.com/dxtBFUZ)
+![](https://imgur.com/v4bF4k6)
+![](https://imgur.com/Z2SubWV)
+
 # Conclusion
 
 # Discussion
