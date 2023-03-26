@@ -43,14 +43,24 @@ Unity version: 2021.3.18
 ![](https://i.imgur.com/XhDZb70.png)
 
 
-![Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69](https://i.imgur.com/tVtmIZ9.png)
-![Average FPS for Width 1: 56 - Average FPS for Wind 0.7: 76](https://i.imgur.com/kI8nsGO.png)
-![Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23](https://i.imgur.com/F5C3Z33.png)
+![](https://i.imgur.com/tVtmIZ9.png)
+_Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69_
+
+![](https://i.imgur.com/kI8nsGO.png)
+_Average FPS for Width 1: 56 - Average FPS for Wind 0.7: 76_
+
+![](https://i.imgur.com/F5C3Z33.png)
+_Average FPS for Tasselation 10: 34 - Average FPS for Tasselation 15: 23_
 
 
-![Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69](https://i.imgur.com/dxtBFUZ.png)
-![Average FPS for Width 1: 51 - Average FPS for Wind 0.7: 68](https://i.imgur.com/Z2SubWV.png)
-![Average FPS for Tasselation 10: 29 - Average FPS for Tasselation 15: 22](https://i.imgur.com/v4bF4k6.png)
+![](https://i.imgur.com/dxtBFUZ.png)
+_Average FPS for Heigth 1: 73 - Average FPS for Heigth 2: 69_
+
+![](https://i.imgur.com/Z2SubWV.png)
+_Average FPS for Width 1: 51 - Average FPS for Wind 0.7: 68_
+
+![](https://i.imgur.com/v4bF4k6.png)
+_Average FPS for Tasselation 10: 29 - Average FPS for Tasselation 15: 22_
 
 # Conclusion
 
